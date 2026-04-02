@@ -1,0 +1,46 @@
+{
+    "students": [
+        {
+            "id": 1,
+            "name": "Flandra"
+        },
+        {
+            "id": 2,
+            "name": "Erisa"
+        }
+    ],
+    "courses": [
+        {
+            "code": "CS101",
+            "title": "Hyrje ne Python Programming"
+        },
+        {
+            "code": "CS102",
+            "title": "Machine Learning"
+        }
+    ],
+    "enrollments": [
+        {
+            "student_id": 1,
+            "course_code": "CS101",
+            "grades": [
+                95,
+                88
+            ]
+        },
+        {
+            "student_id": 2,
+            "course_code": "CS101",
+            "grades": [
+                75
+            ]
+        },
+        {
+            "student_id": 1,
+            "course_code": "CS102",
+            "grades": [
+                90
+            ]
+        }
+    ]
+}
